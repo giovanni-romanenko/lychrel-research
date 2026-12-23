@@ -4,5 +4,6 @@
 set -uo pipefail
 source "$(dirname "$0")/common.sh"
 for t in "$REPO"/ledger/*.ots; do
-    [ -e "$t" ] && "$OTS" upgrade "$t" 2>&1 | sed "s|^|  ${t#$REPO/}: |"
+    if [ -e "$t" ]; then "$OTS" upgrade "$t" 2>&1 | sed "s|^|  ${t#$REPO/}: |"; fi
 done
+exit 0

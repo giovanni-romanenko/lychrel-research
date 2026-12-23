@@ -3,5 +3,6 @@
 set -euo pipefail
 source "$(dirname "$0")/common.sh"
 for f in "$REPO"/ledger/HASHES-*.txt; do
-    [ -e "$f" ] && ots_stamp "$f"
+    if [ -e "$f" ]; then ots_stamp "$f"; fi
 done
+exit 0
