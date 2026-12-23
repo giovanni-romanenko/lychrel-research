@@ -1,0 +1,9 @@
+# never commit plaintext or passwords (they are kept outside this folder anyway)
+*password*
+*SECRET*
+*.tar.gz
+manifest.txt
+/opened/
+*.bak
+local.env
+__pycache__/
