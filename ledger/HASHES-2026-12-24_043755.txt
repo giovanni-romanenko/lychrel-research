@@ -1,0 +1,6 @@
+# SHA-256 of every encrypted file of this repository, 2026-12-24 04:37 +0400.
+# Check: grep -v '^#' ledger/HASHES-2026-12-24_043755.txt | sha256sum -c -     Timestamp: ledger/HASHES-2026-12-24_043755.txt.ots
+3b892d65a10cfeaa21dae45f0c2304f51ab02445d83c02cad7e1c7672fce9b06  results/2026-12-24_024808/results.tar.gz.gpg
+81cc540276f76e76760bc1ebfcec630cacad8cf93b487babc300d933912ef87d  results/2026-12-24_025948/results.tar.gz.gpg
+7792f0b6545b062e31522d581d2a666623fdb5c5df8222db84f3e8829e9cf3cc  results/2026-12-24_042841/results.tar.gz.gpg
+6c04129c78aa126343b61e869711e59712b268782577fc05547cedde50903987  results/2026-12-24_043754/results.tar.gz.gpg
